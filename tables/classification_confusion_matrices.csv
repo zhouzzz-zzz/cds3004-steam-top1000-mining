@@ -1,0 +1,13 @@
+model,actual_label,predicted_label,count
+Dummy baseline,LowerAttention,LowerAttention,50
+Dummy baseline,LowerAttention,HighAttention,0
+Dummy baseline,HighAttention,LowerAttention,26
+Dummy baseline,HighAttention,HighAttention,0
+Decision Tree,LowerAttention,LowerAttention,34
+Decision Tree,LowerAttention,HighAttention,16
+Decision Tree,HighAttention,LowerAttention,9
+Decision Tree,HighAttention,HighAttention,17
+KNN,LowerAttention,LowerAttention,38
+KNN,LowerAttention,HighAttention,12
+KNN,HighAttention,LowerAttention,15
+KNN,HighAttention,HighAttention,11

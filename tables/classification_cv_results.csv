@@ -1,0 +1,4 @@
+model,best_params,best_cv_f1_mean,best_cv_f1_std
+Dummy baseline,{},,
+Decision Tree,"{'model__max_depth': 3, 'model__min_samples_leaf': 20}",0.5036695511791747,0.08511442545638435
+KNN,{'model__n_neighbors': 3},0.4382911757911758,0.07333617985967636

@@ -1,0 +1,4 @@
+case_id,case_name,price_usd,discount_pct,primary_genre,decision_tree_probability,predicted_class,predicted_label,nearest_cluster,cluster_name,cluster_historical_high_attention_share
+A,Co-op survival crafting,29.99,10,Action,0.4142502071251036,0,LowerAttention,1,Multiplayer co-op action,0.5348837209302325
+B,Single-player action RPG,59.99,0,Action,0.7867971598541549,1,HighAttention,2,Single-player action-adventure,0.3706896551724138
+C,Casual management simulation,19.99,0,Simulation,0.40300913487372425,0,LowerAttention,3,Simulation & casual management,0.2236842105263158

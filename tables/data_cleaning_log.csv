@@ -1,0 +1,7 @@
+step,rows_before,rows_after,removed
+0. Raw snapshot,1000,1000,0
+1. Valid release date,1000,998,2
+2. Release year 2024-2026,998,431,567
+3. Released by 2026-03-31,431,426,5
+4. Paid games,426,389,37
+5. Valid review count,389,377,12

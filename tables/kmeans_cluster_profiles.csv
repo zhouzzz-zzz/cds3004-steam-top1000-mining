@@ -1,0 +1,5 @@
+cluster,cluster_name,n_games,high_attention_n,high_attention_share,delta_vs_baseline,median_price_usd,median_review_score_pct
+0,RPG / strategy / builder,99,21,0.21212121212121213,-0.1247488144039868,19.99,88.0
+1,Multiplayer co-op action,86,46,0.5348837209302325,0.19801369440503358,24.99,84.0
+2,Single-player action-adventure,116,43,0.3706896551724138,0.03381962864721488,24.99,86.0
+3,Simulation & casual management,76,17,0.2236842105263158,-0.11318581599888314,19.99,83.0
